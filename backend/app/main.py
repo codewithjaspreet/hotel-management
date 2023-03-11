@@ -10,6 +10,8 @@ from models import Room
 
 import random 
 
+import utils.transport
+import utils.session
 models.Base.metadata.create_all(bind=engine)
 
 app = FastAPI()
